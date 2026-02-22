@@ -65,5 +65,5 @@ def ping (host, timeout=4):
         }
     
 if __name__ == "__main__":
-    result = ping ("127.0.0.1")
+    result = ping ("8.8.8.8")
     print(result)
